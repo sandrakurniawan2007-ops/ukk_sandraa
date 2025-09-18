@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SMKN 4 Tasikmalaya</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Header */
+    header {
+      background-color: #003366;
+      color: white;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 24px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Hero Section */
+    .hero {
+      background-image: url('https://via.placeholder.com/1200x400?text=SMKN+4+Tasikmalaya');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h2 {
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+
+    /* Tentang Sekolah */
+    .tentang {
+      padding: 40px 20px;
+      background-color: #f4f4f4;
+      text-align: center;
+    }
+
+    .tentang h2 {
+      margin-bottom: 20px;
+    }
+
+    /* Berita */
+    .berita {
+      padding: 40px 20px;
+    }
+
+    .berita h2 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .berita-item {
+      max-width: 600px;
+      margin: 0 auto 30px;
+      padding: 20px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+    }
+
+    .berita-item h3 {
+      margin-top: 0;
+    }
+
+    .konten-penuh {
+      display: none;
+    }
+
+    button {
+      margin-top: 10px;
+      padding: 8px 12px;
+      cursor: pointer;
+      background-color: #003366;
+      color: white;
+      border: none;
+      border-radius: 4px;
+    }
+
+    button:hover {
+      background-color: #0055aa;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #003366;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>SMKN 4 Tasikmalaya</h1>
+    <nav>
+      <a href="#">Beranda</a>
+      <a href="#">Profil</a>
+      <a href="#">Jurusan</a>
+      <a href="#">Kontak</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2>Selamat Datang di SMKN 4 Tasikmalaya</h2>
+    <p>Sekolah Menengah Kejuruan dengan berbagai jurusan unggulan!</p>
+  </section>
+
+  <!-- Tentang -->
+  <section class="tentang">
+    <h2>Tentang Kami</h2>
+    <p>SMKN 4 Tasikmalaya merupakan sekolah kejuruan negeri yang berfokus pada pengembangan keterampilan siswa dalam bidang teknik dan non-teknik. Dengan tenaga pengajar profesional dan fasilitas lengkap, kami siap mencetak lulusan yang kompeten dan siap kerja.</p>
+  </section>
+
+  <!-- Berita -->
+  <section class="berita">
+    <h2>Berita Terbaru</h2>
+
+    <div class="berita-item">
+      <h3>Lomba Kompetensi Siswa 2025</h3>
+      <p>SMKN 4 Tasikmalaya kembali mengirimkan perwakilan untuk ajang LKS tingkat nasional...</p>
+      <div class="konten-penuh">
+        <p>Siswa dari jurusan Teknik Komputer dan Jaringan berhasil meraih juara 1 tingkat provinsi dan akan mewakili Jawa Barat di tingkat nasional. Semangat terus untuk membawa nama baik sekolah!</p>
+      </div>
+      <button onclick="toggleBerita(this)">Lihat Selengkapnya</button>
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 SMKN 4 Tasikmalaya. All rights reserved.
+  </footer>
+
+  <!-- Script -->
+  <script>
+    function toggleBerita(button) {
+      const berita = button.parentElement;
+      const konten = berita.querySelector('.konten-penuh');
+      if (konten.style.display === 'none' || konten.style.display === '') {
+        konten.style.display = 'block';
+        button.textContent = 'Sembunyikan';
+      } else {
+        konten.style.display = 'none';
+        button.textContent = 'Lihat Selengkapnya';
+      }
+    }
+  </script>
+
+</body>
+</html>

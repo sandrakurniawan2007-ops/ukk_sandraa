@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Struktur Organisasi SMKN 4 Tasikmalaya</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f9fafb;
+      margin: 0;
+      padding: 20px;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 26px;
+      color: #1f2937;
+    }
+    .org-chart {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 30px;
+    }
+    .level {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .box {
+      background: white;
+      border: 2px solid #2563eb;
+      border-radius: 8px;
+      padding: 15px;
+      text-align: center;
+      width: 200px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .box h3 {
+      margin: 0;
+      font-size: 16px;
+      color: #111827;
+    }
+    .box p {
+      margin: 5px 0 0;
+      font-size: 14px;
+      color: #374151;
+    }
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      color: #6b7280;
+      font-size: 14px;
+    }
+    @media print {
+      body {
+        background: #fff;
+      }
+      .box {
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Struktur Organisasi SMKN 4 Tasikmalaya</h1>
+    <p>Tahun Ajaran 2025/2026</p>
+  </header>
+
+  <div class="org-chart">
+    <!-- Kepala Sekolah -->
+    <div class="level">
+      <div class="box">
+        <h3>Kepala Sekolah</h3>
+        <p>Drs. H. Ahmad Fauzi, M.Pd</p>
+      </div>
+    </div>
+
+    <!-- Wakil Kepala Sekolah -->
+    <div class="level">
+      <div class="box">
+        <h3>Waka Kurikulum</h3>
+        <p>Ibu Siti Rahma, S.Pd</p>
+      </div>
+      <div class="box">
+        <h3>Waka Kesiswaan</h3>
+        <p>Bapak Dedi Supriadi, M.Pd</p>
+      </div>
+      <div class="box">
+        <h3>Waka Humas</h3>
+        <p>Ibu Lina Marlina, S.Pd</p>
+      </div>
+      <div class="box">
+        <h3>Waka Sarpras</h3>
+        <p>Bapak Agus Setiawan, S.T</p>
+      </div>
+    </div>
+
+    <!-- Kepala Program Keahlian -->
+    <div class="level">
+      <div class="box">
+        <h3>Kepala Program TKJ</h3>
+        <p>Pak Budi Hartono, S.Kom</p>
+      </div>
+      <div class="box">
+        <h3>Kepala Program RPL</h3>
+        <p>Bu Nur Aini, S.Kom</p>
+      </div>
+      <div class="box">
+        <h3>Kepala Program TBSM</h3>
+        <p>Pak Yudi Pratama</p>
+      </div>
+      <div class="box">
+        <h3>Kepala Program Tata Boga</h3>
+        <p>Bu Rina Kurniasih</p>
+      </div>
+    </div>
+
+    <!-- Guru dan Staff -->
+    <div class="level">
+      <div class="box">
+        <h3>Dewan Guru</h3>
+        <p>Seluruh Guru SMKN 4 Tasik</p>
+      </div>
+      <div class="box">
+        <h3>Staf TU</h3>
+        <p>Administrasi & Tata Usaha</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 SMKN 4 Tasikmalaya — Struktur Organisasi
+  </footer>
+</body>
+</html>

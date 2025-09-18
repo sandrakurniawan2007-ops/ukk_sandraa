@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeri SMKN 4 Tasikmalaya</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f9fafb;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #4f46e5;
+      color: white;
+      text-align: center;
+      padding: 20px 10px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 24px;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+      padding: 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .gallery img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #e5e7eb;
+      margin-top: 20px;
+      font-size: 14px;
+      color: #444;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Galeri SMKN 4 Tasikmalaya</h1>
+    <p>Kegiatan • Fasilitas • Prestasi</p>
+  </header>
+
+  <section class="gallery">
+    <img src="https://th.bing.com/th/id/OIP.skfE0QlJjk7aBF1C9r5xnwHaFj?w=226&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="Ruang Kelas">
+    <img src="https://th.bing.com/th/id/OIP.XI4VHJeRT_HeOmcaKRZZwQHaFj?w=183&h=181&c=7&r=0&o=5&pid=1.7" alt="Siswa Belajar">
+    <img src="https://th.bing.com/th/id/OIP.f5hHKv4wTWdfYnS2F2vImAAAAA?w=168&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="Laboratorium Komputer">
+    <img src="https://th.bing.com/th/id/OIP.nqXT6Tz8N80IIXX0g0mAdgAAAA?w=169&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="Lapangan Olahraga">
+    <img src="data:image/webp;base64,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" alt="Perpustakaan">
+    <img src="https://th.bing.com/th/id/OIP.jgA49GH0gEq9GRNwIi3ZGgHaE7?w=266&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="Wisuda / Kelulusan">
+  </section>
+
+  <footer>
+    &copy; 2025 SMKN 4 Tasikmalaya — Galeri Sekolah
+  </footer>
+</body>
+</html>

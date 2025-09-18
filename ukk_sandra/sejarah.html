@@ -1,0 +1,88 @@
+  <div className="min-h-screen bg-gray-50 p-6">
+      <div className="max-w-5xl mx-auto bg-white shadow-xl rounded-2xl overflow-hidden">
+        {/* Header */}
+        <header className="bg-gradient-to-r from-blue-600 to-indigo-600 text-white p-8">
+          <div className="flex items-center gap-6">
+            <div className="w-24 h-24 bg-white/20 rounded-full flex items-center justify-center text-2xl font-bold">SMK</div>
+            <div>
+              <h1 className="text-3xl font-extrabold">{school.nama}</h1>
+              <p className="mt-1 opacity-90">{school.alamat}</p>
+            </div>
+          </div>
+        </header>
+
+        {/* Content */}
+        <main className="p-8 grid grid-cols-1 lg:grid-cols-3 gap-8">
+          <section className="lg:col-span-2">
+            <article className="prose max-w-none">
+              <h2>Sejarah Singkat</h2>
+              <p>{school.tentang}</p>
+              <p><strong>Tahun berdiri:</strong> {school.berdiri}</p>
+
+              <h3>Visi</h3>
+              <p>{school.visi}</p>
+
+              <h3>Misi</h3>
+              <ul>
+                {school.misi.map((m, i) => (
+                  <li key={i}>{m}</li>
+                ))}
+              </ul>
+
+              <h3 className="mt-6">Periode &amp; Tonggak Sejarah</h3>
+              <div className="mt-4 space-y-4">
+                {school.timeline.map((item, idx) => (
+                  <div key={idx} className="border-l-4 border-indigo-600 pl-4 py-2 bg-indigo-50/40 rounded-lg">
+                    <div className="flex items-baseline justify-between">
+                      <h4 className="font-semibold">{item.judul}</h4>
+                      <span className="text-sm opacity-80">{item.tahun}</span>
+                    </div>
+                    <p className="mt-1 text-sm">{item.deskripsi}</p>
+                  </div>
+                ))}
+              </div>
+            </article>
+
+            <div className="mt-8">
+              <h3>Galeri</h3>
+              <p className="text-sm opacity-80">Tambahkan foto kegiatan dan fasilitas sekolah di sini.</p>
+              <div className="mt-3 grid grid-cols-2 md:grid-cols-4 gap-3">
+                {Array.from({ length: 4 }).map((_, i) => (
+                  <div key={i} className="h-32 bg-gray-200 rounded-lg flex items-center justify-center text-xs opacity-70">Foto {i + 1}</div>
+                ))}
+              </div>
+            </div>
+          </section>
+
+          {/* Sidebar */}
+          <aside className="space-y-6">
+            <div className="p-4 bg-white rounded-2xl shadow-sm border">
+              <h4 className="font-semibold">Kontak</h4>
+              <p className="text-sm mt-2">Telepon: {school.kontak.telepon}</p>
+              <p className="text-sm">Email: {school.kontak.email}</p>
+            </div>
+
+            <div className="p-4 bg-white rounded-2xl shadow-sm border">
+              <h4 className="font-semibold">Unduh</h4>
+              <p className="text-sm mt-2">Cetak atau ekspor halaman sejarah ini untuk materi publikasi sekolah.</p>
+              <div className="mt-3 flex gap-2">
+                <button className="px-3 py-2 rounded-lg border font-medium text-sm">Cetak</button>
+                <button className="px-3 py-2 rounded-lg border font-medium text-sm">Ekspor PDF</button>
+              </div>
+            </div>
+
+            <div className="p-4 bg-white rounded-2xl shadow-sm border">
+              <h4 className="font-semibold">Social</h4>
+              <p className="text-sm mt-2">Tambahkan tautan sosial media sekolah jika ada.</p>
+            </div>
+          </aside>
+        </main>
+
+        {/* Footer */}
+        <footer className="bg-gray-100 p-4 text-center text-sm">
+          © {new Date().getFullYear()} {school.nama} — Semua hak dilindungi
+        </footer>
+      </div>
+    </div>
+  );
+}
